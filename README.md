@@ -8,7 +8,7 @@
 
 ### Analista de Dados | Graduada em Análise e Desenvolvimento de Sistemas
 
-Olá! Sou a Fernanda, tenho 22 anos e sou uma profissional de TI com foco em **Análise de Dados e Business Intelligence**. Atualmente trabalho como Analista de Dados Jr., onde aplico tecnologia para resolver desafios de negócio. Sou graduada em Análise e Desenvolvimento de Sistemas e sou apaixonada por transformar grandes volumes de dados em decisões estratégicas.
+Olá! Sou a Fernanda, tenho 22 anos e sou uma profissional de TI com foco em **Análise de Dados**. Atualmente trabalho como Analista de Dados Jr, onde aplico tecnologia para resolver desafios de negócio. Sou graduada em Análise e Desenvolvimento de Sistemas e estou realizando uma pós-graduação em Data Analytics para me aprofundar no mundo de dados.
 
 **`👤 Conecte-se comigo:`**
 <div> 
@@ -20,16 +20,6 @@ Olá! Sou a Fernanda, tenho 22 anos e sou uma profissional de TI com foco em **A
 
 ---
 ### 🤖 Linguagens e Tecnologias
-
-
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
 
  <img 
      align="left" 
@@ -72,15 +62,6 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-ori
     width="30px" 
     style="padding-right: 10px;"
 src="https://devicon-website.vercel.app/api/raspberrypi/original.svg"></img>
-
-
-  <img 
-    align="left" 
-    alt="Linux" 
-    title="Linux"
-    width="30px" 
-    style="padding-right: 10px;"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
 
   <img 
     align="left" 
