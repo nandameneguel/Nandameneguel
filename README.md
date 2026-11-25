@@ -8,7 +8,7 @@
 
 ### Analista de Dados | Graduada em Análise e Desenvolvimento de Sistemas
 
-Olá! Sou a Fernanda, tenho 22 anos e sou uma profissional de TI com foco em **Análise de Dados**. Atualmente trabalho como Analista de Dados Jr, onde aplico tecnologia para resolver desafios de negócio. Sou graduada em Análise e Desenvolvimento de Sistemas e estou realizando uma pós-graduação em Data Analytics para me aprofundar no mundo de dados.
+Olá! Sou a Fernanda, tenho 22 anos e sou uma profissional de Dados. Atualmente trabalho como Analista de Dados Jr, onde aplico tecnologia para resolver desafios de negócio. Sou graduada em Análise e Desenvolvimento de Sistemas e estou realizando uma pós-graduação em Data Analytics para me aprofundar no mundo de dados.
 
 **`👤 Conecte-se comigo:`**
 <div> 
